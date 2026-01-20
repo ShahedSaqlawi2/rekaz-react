@@ -8,10 +8,10 @@ function Header({ count, FavCount }) {
     () => localStorage.getItem("mood") || "light"
   );
   const changeMood = () => {
-    setmood((prev) => (prev === "dark" ? "" : "dark"));
+    setmood((prev) => (prev === "dark" ? "light" : "dark"));
   };
   useEffect(() => {
-    if (mood) {
+    if (mood === "dark") {
       document.body.classList.add("dark");
     } else {
       document.body.classList.remove("dark");
