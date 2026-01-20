@@ -1,0 +1,12 @@
+export const BASE_URL = `http://localhost:3000`;
+export const products_API = `${BASE_URL}/products`;
+export const COMMUNITIES_API = `${BASE_URL}/coumnity`;
+export const PAYMENTS_API = `${BASE_URL}/payments`;
+export const DIMENSION_API = `${BASE_URL}/dimension`;
+export const CRITERIA_API = `${BASE_URL}/criteria`;
+export const COMPANY_API = `${BASE_URL}/company`;
+export const COMMUNITY_CRITERIA_API = `${BASE_URL}/community_criteria`;
+export const NOTIFICATION_API = `${BASE_URL}/notification`;
+export const COMMON_API = `${BASE_URL}/common`;
+export const SOCKET_LINK_API = SOCKET_LINK;
+export const EXPORT_API = `${BASE_URL}/common/export-excel/`;

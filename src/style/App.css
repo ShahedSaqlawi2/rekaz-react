@@ -1,0 +1,378 @@
+:root {
+  --green: #70cfbe;
+  --blue: #1c40a8;
+  --text: #374151;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body {
+  text-align: right;
+  direction: rtl;
+  font-family: "Readex Pro", sans-serif;
+  font-style: normal;
+}
+/* section {
+  flex: 1;
+} */
+
+/* html,
+body {
+  height: 100%;
+} */
+header {
+  background: var(--white);
+  box-shadow: 0 2px 4px -2px rgba(0, 0, 0, 0.1),
+    0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+header .nav-link.active {
+  color: var(--green) !important;
+  font-weight: 700;
+}
+.swiperImage {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+a {
+  text-align: start;
+  font-size: 16px;
+  text-decoration: unset;
+  line-height: 24px;
+}
+.SectionPadding {
+  padding: 50px 0;
+}
+.footer-contact a {
+  direction: ltr;
+}
+h1 {
+  font-size: 36px;
+  margin: 0;
+  color: var(--blue);
+  font-weight: bold;
+  line-height: 120%;
+}
+.Banner * {
+  color: #fff;
+}
+.productName {
+  text-decoration: none;
+}
+h2 {
+  font-size: 24px;
+  margin: 0;
+  color: var(--green);
+  font-weight: bold;
+  line-height: 150%;
+}
+h3 {
+  color: #fff;
+  text-align: start;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.Banner {
+  height: 300px;
+}
+p {
+  font-size: 16px;
+  margin: 0;
+  text-align: justify;
+  line-height: 130%;
+  color: var(--text);
+}
+h3 {
+  font-size: 24px;
+  margin: 0;
+  line-height: 130%;
+}
+h4 {
+  font-size: 18px;
+  margin: 0;
+  line-height: 120%;
+  color: var(--blue);
+  font-weight: 600;
+}
+.bs-48 {
+  --bs-gutter-x: 48px;
+}
+.rowGap {
+  row-gap: 30px;
+}
+.swiperImage * {
+  color: #fff;
+}
+.swiperImage h3 {
+  max-width: 600px;
+  text-align: center;
+  margin: 0;
+}
+
+.swiperImage h1 {
+  font-size: 50px;
+}
+
+.greenBtn,
+.blueBtn {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background-color: var(--green);
+  border: 1px solid var(--green);
+  color: #fff;
+}
+.greenBtn:hover {
+  background-color: unset;
+  color: var(--green);
+}
+.blueBtn {
+  padding: 5px 30px;
+  border-radius: 10px;
+  background-color: var(--blue);
+  border: 1px solid var(--blue);
+}
+.blueBtn:hover {
+  background-color: unset;
+  color: var(--blue);
+}
+
+.Oldprice span {
+  text-decoration: line-through;
+}
+.price span {
+  color: var(--green);
+}
+footer {
+  padding: 20px 0;
+  background-color: var(--blue);
+}
+.footer-top {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--Grey-Forms, #6b7280);
+}
+.footer-bottom {
+  padding-top: 32px;
+}
+footer * {
+  color: #f9fafb;
+}
+.gap-12 {
+  gap: 12px;
+}
+.erroText {
+  max-width: 400px;
+  text-align: center;
+}
+.cardBox {
+  border: 1px solid var(--Borders, #d1d5db);
+  border-radius: 12px;
+  /* background: #fff; */
+  box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.1),
+    0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+.noDataImage {
+  height: 200px;
+}
+.itemsCardImage {
+  max-width: 100px;
+}
+.noDataImage img {
+  height: 100%;
+}
+.errorTitle h1 {
+  font-size: 50px;
+}
+
+.producCard {
+  padding: 10px;
+  border: 1px solid #f0f0f0;
+}
+.producCard .greenBtn {
+  padding: 5px 10px;
+}
+.cardItems,
+.favItem {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--Borders, #d1d5db);
+}
+.deleteItems {
+  border-radius: 0;
+}
+
+.NOqty {
+  border: 1px solid #ef4444;
+  padding: 10px;
+}
+.NOqty p {
+  color: #ef4444;
+}
+#app {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+main {
+  flex: 1;
+}
+
+.disabled {
+  filter: grayscale(100);
+  pointer-events: none;
+}
+
+.QtyData img {
+  max-width: 20px;
+  cursor: pointer;
+}
+
+.breadcrumb-item + .breadcrumb-item {
+  padding-left: unset;
+  padding-right: var(--bs-breadcrumb-item-padding-x);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  float: right;
+  padding-right: unset;
+  padding-left: var(--bs-breadcrumb-item-padding-x);
+}
+
+.breadcrumb-item a {
+  color: var(--text);
+  text-align: start;
+  font-size: 14px;
+  font-style: normal;
+  text-decoration: unset;
+  font-weight: 400;
+  line-height: 20px;
+  text-decoration: none;
+}
+.breadcrumb-item.active {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.favIcon.active i {
+  color: #ef4444;
+}
+
+.favIcon i {
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.addToFav {
+  border-radius: 4px;
+  padding: 5px 10px;
+  background: var(--Light-BG, #f9fafb);
+}
+
+.productName {
+  height: 50px;
+}
+
+.productDesc {
+  height: 50px;
+}
+.productImageCard {
+  height: 150px;
+  text-align: center;
+}
+
+.productImageCard img {
+  height: 100%;
+}
+.FavImage {
+  width: 150px;
+}
+.cart-count {
+  position: absolute;
+  right: -8px;
+  top: -8px;
+  color: var(--blue) !important;
+  background: var(--green);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  right: 0px;
+  top: -3px;
+  width: 20px;
+  height: 20px;
+  z-index: 11;
+}
+
+.cart {
+  position: relative;
+}
+.link {
+  color: var(--green);
+}
+
+.itemProduct {
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.TotalPrice {
+  padding: 10px 0;
+  border-top: 1px solid #f0f0f0;
+}
+.delete {
+  border-radius: 9999px;
+  background: var(--Red-shade, #fef2f2);
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.delete i {
+  color: #ef4444;
+}
+label {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.cartName {
+  border-bottom: 1px solid #f0f0f0;
+}
+.cartName h4 {
+  cursor: pointer;
+}
+.Quantiy {
+  height: 40px;
+}
+
+.dark {
+  background-color: #000;
+}
+
+.dark p,
+.dark a,
+.dark label,
+.dark span {
+  color: #fff;
+}
+
+.dark .producCard {
+  background-color: #000;
+}
+
+.image {
+  width: 20px;
+}
