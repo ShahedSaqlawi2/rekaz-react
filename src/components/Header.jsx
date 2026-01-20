@@ -75,7 +75,7 @@ function Header({ count, FavCount }) {
               </li>
 
               <button className="blueBtn" onClick={() => changeMood()}>
-                {mood === "dark" ? "الوضع الليلي " : "الوضع النهاري"}
+                {mood === "light" ? "الوضع الليلي " : "الوضع النهاري"}
               </button>
             </ul>
           </div>
